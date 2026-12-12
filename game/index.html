@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern of the Sunken Vault — a maze of five drowned depths</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #05090d;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  }
+  #vault {
+    width: min(100vw, calc(100vh * 16 / 9));
+    aspect-ratio: 16 / 9;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65);
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<canvas id="vault" width="1280" height="720" aria-label="Lantern of the Sunken Vault maze game"></canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
